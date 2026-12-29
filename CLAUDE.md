@@ -1,6 +1,6 @@
 # Personal Portfolio
 
-Client-side SPA (PWA) to present personal portfolio as blog posts, lists of links, regerences at Web-apps and GitHub projects.
+Client-side SPA to present personal portfolio as blog posts, lists of links, regerences at Web-apps and GitHub projects.
 
 ## Implementation technology
 
