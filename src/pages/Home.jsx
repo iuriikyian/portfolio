@@ -11,7 +11,7 @@ const SECTIONS = [
   {
     to: "/projects",
     title: "Projects",
-    text: "GitHub projects and Demo applications ",
+    text: "GitHub projects and Demo applications",
   },
   { to: "/links", title: "Links", text: "Useful references and resources" },
   { to: "/cv", title: "CV", text: "Résumé at a glance" },
